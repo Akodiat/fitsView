@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <title>View FITS files</title>
+  </head>
+  <body>
+
+    <main class="container">
+      <h1>FITS Viewer</h1>
+      <article>
+        <label>
+          Input FITS file
+          <input type="file" id="fileInput">
+        </label>
+        <canvas id="imageCanvas"></canvas>
+      </article>
+    </main>
+
+    <script src="lib/fits.js"></script>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
